@@ -15,7 +15,7 @@ export function Navbar() {
         <a href="#" className="flex items-center gap-2">
           <Sparkles className="h-5 w-5 text-primary" strokeWidth={1.5} />
           <span className="font-serif text-2xl font-semibold tracking-wide">
-            Smokey<span className="italic text-primary">Vibe</span>
+            TaniecW<span className="italic text-primary">Chmurach</span>
           </span>
         </a>
         <nav className="hidden items-center gap-8 lg:flex">

@@ -17,7 +17,7 @@ export function Footer() {
             <div className="flex items-center gap-2">
               <Sparkles className="h-5 w-5 text-primary" strokeWidth={1.5} />
               <span className="font-serif text-2xl font-semibold">
-                Smokey<span className="italic text-primary">Vibe</span>
+                TaniecW<span className="italic text-primary">Chmurach</span>
               </span>
             </div>
             <p className="mt-4 max-w-md text-sm leading-relaxed text-muted-foreground">
@@ -73,7 +73,7 @@ export function Footer() {
                 <Phone className="h-4 w-4 text-primary" strokeWidth={1.6} /> +48 500 000 000
               </li>
               <li className="flex items-center gap-2">
-                <Mail className="h-4 w-4 text-primary" strokeWidth={1.6} /> hello@smokeyvibe.pl
+                <Mail className="h-4 w-4 text-primary" strokeWidth={1.6} /> hello@taniecwchmurach.pl
               </li>
               <li className="text-xs text-muted-foreground/80 pt-2">
                 Wysyłka na terenie całej Polski.
@@ -83,7 +83,7 @@ export function Footer() {
         </div>
 
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-border pt-6 text-xs text-muted-foreground sm:flex-row">
-          <div>© {new Date().getFullYear()} SmokeyVibe. Wszelkie prawa zastrzeżone.</div>
+          <div>© {new Date().getFullYear()} TaniecWChmurach. Wszelkie prawa zastrzeżone.</div>
           <div className="flex gap-6">
             <a href="#" className="hover:text-primary">
               Regulamin
