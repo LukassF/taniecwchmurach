@@ -16,12 +16,12 @@ export function HowItWorks() {
     {
       icon: <ShieldCheck className="h-6 w-6" strokeWidth={1.5} />,
       title: "Dozownik i Rękawice",
-      desc: "Umieść siatkę dozującą w wiadrze i załóż rękawice ochronne z zestawu.",
+      desc: "Załóż rękawice, aby bezpiecznie obsłużyć dym. Możesz też dozownika, aby luźno wsypywać zawartość.",
     },
     {
       icon: <PackageCheck className="h-6 w-6" strokeWidth={1.5} />,
       title: "Porcjowany Woreczek 1 kg",
-      desc: "Otwórz 1-kilogramowy woreczek z uchwytem i wsyp zawartość — bez łopat i przesypywania.",
+      desc: "Wrzuć 1-kilogramowy woreczek z uchwytem do wiadra i poczekaj 30 sekund, aż zacznie się wydobywać pachnący dym.",
     },
     {
       icon: <Sparkles className="h-6 w-6" strokeWidth={1.5} />,

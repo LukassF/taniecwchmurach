@@ -4,56 +4,63 @@ import { useScrollReveal } from "@/hooks/use-scroll-reveal";
 import { cn } from "@/lib/utils";
 
 import { SectionHeader } from "./section-header";
+export const STRIPE_PAYMENT_LINK = "https://buy.stripe.com/";
+// Each package is a Stripe Payment Link (Dashboard → Payment links). Stripe hosts
+// the checkout page and sends the automatic payment-receipt email — no backend needed.
+export const PACKAGES = [
+  {
+    name: "Zestaw Kameralny",
+    kg: "5 kg",
+    price: "120",
+    perKg: "~24 zł/kg",
+    desc: "Na mniejsze przyjęcia i efektowne drinki weselne.",
+    features: [
+      "5 × woreczek 1 kg z uchwytem",
+      "Olejek zapachowy (1 zapach)",
+      "Rękawice ochronne i dozownik",
+      "Termobox izotermiczny",
+      "10 minut efektownego dymu na parkiecie",
+    ],
+    highlight: false,
+    stripeId: "test_9B6cN60qDendbsKagr2Fa05",
+  },
+  {
+    name: "Zestaw Ślubny Premium",
+    kg: "10 kg",
+    price: "160",
+    perKg: "~16 zł/kg",
+    desc: "Najczęściej zamawiany — pierwszy taniec plus tort.",
+    features: [
+      "10 × woreczek 1 kg z uchwytem",
+      "Olejek zapachowy (2 zapachy do wyboru)",
+      "Pełen komplet akcesoriów",
+      "Termometr do wody",
+      "Dedykowane wsparcie WhatsApp",
+      "25 minut efektownego dymu na parkiecie",
+    ],
+    highlight: true,
+    stripeId: "test_aFa4gA1uH3IzeEW1JV2Fa04",
+  },
+  {
+    name: "Zestaw Grand VIP",
+    kg: "15 kg",
+    price: "225",
+    perKg: "~15 zł/kg",
+    desc: "Taniec, tort i sesja zdjęciowa w chmurach.",
+    features: [
+      "15 × woreczek 1 kg z uchwytem",
+      "3 zapachy premium",
+      "Pełen komplet akcesoriów",
+      "Dedykowane wsparcie WhatsApp",
+      "40 minut efektownego dymu na parkiecie",
+    ],
+    highlight: false,
+    stripeId: "test_4gM4gAddp6ULaoGgEP2Fa03",
+  },
+] as const;
 
 export function Pricing() {
   const gridRef = useScrollReveal<HTMLDivElement>({ y: 50, selector: ":scope > div" });
-
-  const packages = [
-    {
-      name: "Zestaw Kameralny",
-      kg: "5 kg",
-      price: "899",
-      perKg: "~180 zł/kg",
-      desc: "Na mniejsze przyjęcia i efektowne drinki weselne.",
-      features: [
-        "5 × woreczek 1 kg z uchwytem",
-        "Olejek zapachowy (1 zapach)",
-        "Siatka dozująca + rękawice",
-        "Termobox izotermiczny",
-      ],
-      highlight: false,
-    },
-    {
-      name: "Zestaw Ślubny Premium",
-      kg: "10 kg",
-      price: "1 599",
-      perKg: "~160 zł/kg",
-      desc: "Najczęściej zamawiany — pierwszy taniec plus tort.",
-      features: [
-        "10 × woreczek 1 kg z uchwytem",
-        "Olejek zapachowy (2 zapachy do wyboru)",
-        "Pełen komplet akcesoriów",
-        "Termometr do wody",
-        "Dedykowane wsparcie WhatsApp",
-      ],
-      highlight: true,
-    },
-    {
-      name: "Zestaw Grand VIP",
-      kg: "15 kg",
-      price: "2 299",
-      perKg: "~153 zł/kg",
-      desc: "Taniec, tort i sesja zdjęciowa w chmurach.",
-      features: [
-        "15 × woreczek 1 kg z uchwytem",
-        "3 zapachy premium",
-        "Podwójny termobox",
-        "Konsultacja z koordynatorem",
-        "Dostawa priorytetowa",
-      ],
-      highlight: false,
-    },
-  ];
 
   return (
     <section id="zestawy" className="py-24 sm:py-32">
@@ -69,7 +76,7 @@ export function Pricing() {
         />
 
         <div ref={gridRef} className="mt-16 grid gap-6 lg:grid-cols-3 lg:items-stretch">
-          {packages.map((p) => (
+          {PACKAGES.map((p) => (
             <div key={p.name} className="h-full">
               <div
                 className={cn(
@@ -120,7 +127,7 @@ export function Pricing() {
                 </ul>
 
                 <a
-                  href="#kalkulator"
+                  href={STRIPE_PAYMENT_LINK + p.stripeId}
                   className={cn(
                     "mt-8 inline-flex items-center justify-center rounded-full px-6 py-3.5 text-sm font-medium transition-all",
                     p.highlight

@@ -15,6 +15,7 @@ import {
 } from "@/components/ui/select";
 import { useScrollReveal } from "@/hooks/use-scroll-reveal";
 
+import { PACKAGES, STRIPE_PAYMENT_LINK } from "./pricing";
 import { SectionHeader } from "./section-header";
 
 const MOMENTS = {
@@ -162,11 +163,19 @@ export function Calculator() {
 
           <div className="border-t border-border bg-secondary/30 px-8 py-6 text-center sm:px-10">
             <Button
+              asChild
               className="h-12 rounded-full bg-foreground px-8 text-background shadow-md hover:bg-foreground/90 hover:shadow-lg"
               size="lg"
             >
-              Przejdź do rezerwacji zestawu
-              <Heart className="ml-2 h-4 w-4" strokeWidth={2} />
+              <a
+                href={
+                  STRIPE_PAYMENT_LINK +
+                  PACKAGES.find((p) => p.name === MOMENTS[moment].setName)!.stripeId
+                }
+              >
+                Przejdź do rezerwacji zestawu
+                <Heart className="ml-2 h-4 w-4" strokeWidth={2} />
+              </a>
             </Button>
           </div>
         </div>
