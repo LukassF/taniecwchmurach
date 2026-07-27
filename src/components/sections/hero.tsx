@@ -29,8 +29,8 @@ export function Hero() {
         </h1>
 
         <p className="mx-auto mt-8 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-          Gotowe zestawy suchego lodu w lekkich, wygodnych{" "}
-          <span className="text-foreground">1-kilogramowych woreczkach z uchwytem</span>. Bez
+          Czysty suchy lód odważony dokładnie na Wasz moment, w komplecie z{" "}
+          <span className="text-foreground">elegancką kartą z instrukcją i życzeniami</span>. Bez
           myślenia o wadze, bez ciężkich maszyn i bez stresu w Dniu Ślubu.
         </p>
 

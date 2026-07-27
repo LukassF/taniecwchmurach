@@ -22,19 +22,16 @@ const MOMENTS = {
   first_dance: {
     label: "Pierwszy Taniec",
     kg: 5,
-    portions: 5,
     setName: "Zestaw Kameralny",
   },
   first_cake: {
     label: "Pierwszy Taniec + Tort",
     kg: 10,
-    portions: 10,
     setName: "Zestaw Ślubny Premium",
   },
   full: {
     label: "Pełna Impreza i Drinki",
     kg: 15,
-    portions: 15,
     setName: "Zestaw Grand VIP",
   },
 } as const;
@@ -133,7 +130,7 @@ export function Calculator() {
                   <>
                     {result.cfg.setName} <span className="text-primary">{result.cfg.kg} kg</span>
                     <div className="text-xs font-normal text-muted-foreground">
-                      {result.cfg.portions} × wygodny woreczek 1 kg
+                      suchego lodu + karta z instrukcją i życzeniami
                     </div>
                   </>
                 ) : (

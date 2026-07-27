@@ -78,7 +78,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "Gotowe zestawy suchego lodu w wygodnych 1 kg woreczkach. Magiczny pierwszy taniec w chmurach pachnącej mgły.",
+          "Suchy lód odważony na Wasz moment, w komplecie z elegancką kartą z instrukcją i życzeniami. Magiczny pierwszy taniec w chmurach pachnącej mgły.",
       },
       { name: "author", content: "SmokeyVibe" },
       {

@@ -15,13 +15,13 @@ export function HowItWorks() {
     },
     {
       icon: <ShieldCheck className="h-6 w-6" strokeWidth={1.5} />,
-      title: "Dozownik i Rękawice",
-      desc: "Załóż rękawice, aby bezpiecznie obsłużyć dym. Możesz też dozownika, aby luźno wsypywać zawartość.",
+      title: "Rękawice Ochronne",
+      desc: "Załóż rękawice, aby bezpiecznie obsłużyć suchy lód i luźno wsypać go do wiadra.",
     },
     {
       icon: <PackageCheck className="h-6 w-6" strokeWidth={1.5} />,
-      title: "Porcjowany Woreczek 1 kg",
-      desc: "Wrzuć 1-kilogramowy woreczek z uchwytem do wiadra i poczekaj 30 sekund, aż zacznie się wydobywać pachnący dym.",
+      title: "Odważona Porcja",
+      desc: "Wsyp odważoną porcję suchego lodu do wiadra i poczekaj 30 sekund, aż zacznie się wydobywać pachnący dym.",
     },
     {
       icon: <Sparkles className="h-6 w-6" strokeWidth={1.5} />,

@@ -10,10 +10,10 @@ export function WhatsInTheBox() {
   const items = [
     {
       icon: <PackageCheck className="h-5 w-5" strokeWidth={1.5} />,
-      title: "1 kg Woreczki z Uchwytem",
-      desc: "Wygodne porcje, zero bałaganu i sypania.",
+      title: "Suchy Lód Spożywczy",
+      desc: "Czysty suchy lód odważony dokładnie na Wasz moment — bez woreczków, bez porcji.",
       image:
-        "https://images.unsplash.com/photo-1644015040594-8924d3ecc0dd?w=600&q=70&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1608889825205-eebdb9fc5806?w=600&q=70&auto=format&fit=crop",
     },
     {
       icon: <Flower2 className="h-5 w-5" strokeWidth={1.5} />,
@@ -45,8 +45,8 @@ export function WhatsInTheBox() {
     },
     {
       icon: <Heart className="h-5 w-5" strokeWidth={1.5} />,
-      title: "Instrukcja Krok po Kroku",
-      desc: "Elegancka karta z instrukcją dla DJ-a.",
+      title: "Karta z Instrukcją i Życzeniami",
+      desc: "Elegancka kartka krok po kroku dla DJ-a, a na odwrocie ciepłe życzenia dla Pary Młodej.",
       image:
         "https://images.unsplash.com/photo-1646568779353-b9d2b903b3e1?w=600&q=70&auto=format&fit=crop",
     },

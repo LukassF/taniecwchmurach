@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { CheckCircle2, Mail, PackageCheck, Play, Sparkles, Thermometer } from "lucide-react";
+import { CheckCircle2, Heart, Mail, PackageCheck, Play, Sparkles, Thermometer } from "lucide-react";
 
 import { Footer } from "@/components/sections/footer";
 
@@ -14,7 +14,7 @@ const steps = [
   },
   {
     icon: <PackageCheck className="h-5 w-5" strokeWidth={1.5} />,
-    text: "Załóż rękawice i wrzuć odpowiednią ilość woreczków do wiadra.",
+    text: "Załóż rękawice i wsyp odważoną ilość suchego lodu do wiadra.",
   },
   {
     icon: <Sparkles className="h-5 w-5" strokeWidth={1.5} />,
@@ -54,9 +54,15 @@ function ThankYouPage() {
             spam).
           </p>
 
-          <div className="mx-auto mt-6 inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-2 text-sm text-muted-foreground">
-            <Mail className="h-4 w-4 text-primary" strokeWidth={1.8} />
-            Potwierdzenie znajdziesz w swojej skrzynce e-mail
+          <div className="mx-auto mt-6 flex max-w-md flex-col items-center gap-3 sm:flex-row sm:justify-center">
+            <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-2 text-sm text-muted-foreground">
+              <Mail className="h-4 w-4 text-primary" strokeWidth={1.8} />
+              Potwierdzenie znajdziesz w swojej skrzynce e-mail
+            </div>
+            <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-2 text-sm text-muted-foreground">
+              <Heart className="h-4 w-4 text-primary" strokeWidth={1.8} />W paczce czeka karta z
+              życzeniami
+            </div>
           </div>
         </div>
 

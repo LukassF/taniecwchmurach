@@ -16,7 +16,7 @@ export function Testimonials() {
     },
     {
       quote:
-        "Woreczki 1 kg to strzał w dziesiątkę — DJ obsłużył wszystko sam, bez łopat i chaosu w kuchni.",
+        "Suchy lód przyjechał odważony co do grama, a dołączona karta z życzeniami wycisnęła nam łzy jeszcze przed weselem.",
       names: "Klaudia & Piotr",
       date: "Sopot, wrzesień 2024",
     },
