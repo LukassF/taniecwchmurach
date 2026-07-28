@@ -11,7 +11,7 @@ export function Hero() {
         playsInline
         aria-hidden="true"
       >
-        <source src="/wedding.mp4" type="video/mp4" />
+        <source src="/dryice.mp4" type="video/mp4" />
       </video>
       <div className="absolute inset-0 bg-gradient-to-b from-background/90 via-background/85 to-secondary/85" />
 
@@ -25,7 +25,7 @@ export function Hero() {
           <span className="font-serif italic font-medium text-primary">
             Magiczny Pierwszy Taniec
           </span>
-          <br className="hidden md:block" /> w Chmurach Pachnącej Mgły
+          <br className="hidden md:block" /> w Obłokach Pachnącej Mgły
         </h1>
 
         <p className="mx-auto mt-8 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">

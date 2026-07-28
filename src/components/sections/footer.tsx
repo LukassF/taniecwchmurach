@@ -1,4 +1,5 @@
-import { Facebook, Instagram, Mail, Phone, Sparkles } from "lucide-react";
+import { Link } from "@tanstack/react-router";
+import { Facebook, Instagram, Mail, Phone } from "lucide-react";
 
 import { useScrollReveal } from "@/hooks/use-scroll-reveal";
 
@@ -15,9 +16,9 @@ export function Footer() {
         <div ref={gridRef} className="grid gap-12 md:grid-cols-4">
           <div className="md:col-span-2">
             <div className="flex items-center gap-2">
-              <Sparkles className="h-5 w-5 text-primary" strokeWidth={1.5} />
+              <img src="/favicon.png" alt="" className="h-8 w-8" />
               <span className="font-serif text-2xl font-semibold">
-                TaniecW<span className="italic text-primary">Chmurach</span>
+                TaniecW<span className="italic text-primary">Obłokach</span>
               </span>
             </div>
             <p className="mt-4 max-w-md text-sm leading-relaxed text-muted-foreground">
@@ -61,6 +62,11 @@ export function Footer() {
                   FAQ
                 </a>
               </li>
+              <li>
+                <a href="#kontakt" className="hover:text-primary">
+                  Kontakt
+                </a>
+              </li>
             </ul>
           </div>
 
@@ -70,10 +76,11 @@ export function Footer() {
             </h5>
             <ul className="mt-4 space-y-3 text-sm text-muted-foreground">
               <li className="flex items-center gap-2">
-                <Phone className="h-4 w-4 text-primary" strokeWidth={1.6} /> +48 500 000 000
+                <Phone className="h-4 w-4 text-primary" strokeWidth={1.6} /> +48 798 767 199
               </li>
               <li className="flex items-center gap-2">
-                <Mail className="h-4 w-4 text-primary" strokeWidth={1.6} /> hello@taniecwchmurach.pl
+                <Mail className="h-4 w-4 text-primary" strokeWidth={1.6} />{" "}
+                lodywdomu.kontakt@gmail.com
               </li>
               <li className="text-xs text-muted-foreground/80 pt-2">
                 Wysyłka na terenie całej Polski.
@@ -83,14 +90,14 @@ export function Footer() {
         </div>
 
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-border pt-6 text-xs text-muted-foreground sm:flex-row">
-          <div>© {new Date().getFullYear()} TaniecWChmurach. Wszelkie prawa zastrzeżone.</div>
+          <div>© {new Date().getFullYear()} TaniecWObłokach. Wszelkie prawa zastrzeżone.</div>
           <div className="flex gap-6">
-            <a href="#" className="hover:text-primary">
+            <Link to="/regulamin" className="hover:text-primary">
               Regulamin
-            </a>
-            <a href="#" className="hover:text-primary">
+            </Link>
+            <Link to="/polityka-prywatnosci" className="hover:text-primary">
               Polityka prywatności
-            </a>
+            </Link>
           </div>
         </div>
       </div>

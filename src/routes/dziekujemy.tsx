@@ -3,7 +3,22 @@ import { CheckCircle2, Heart, Mail, PackageCheck, Play, Sparkles, Thermometer } 
 
 import { Footer } from "@/components/sections/footer";
 
+const TITLE = "Dziękujemy za zamówienie – TaniecWObłokach";
+const DESCRIPTION =
+  "Zamówienie zestawu suchego lodu na wesele zostało przyjęte. Sprawdź skrzynkę e-mail i przygotuj się na magiczny pierwszy taniec w obłokach.";
+
 export const Route = createFileRoute("/dziekujemy")({
+  head: () => ({
+    meta: [
+      { title: TITLE },
+      { name: "description", content: DESCRIPTION },
+      { name: "robots", content: "noindex, nofollow" },
+      { property: "og:title", content: TITLE },
+      { property: "og:description", content: DESCRIPTION },
+      { property: "og:url", content: "https://taniecwoblokach.pl/dziekujemy" },
+    ],
+    links: [{ rel: "canonical", href: "https://taniecwoblokach.pl/dziekujemy" }],
+  }),
   component: ThankYouPage,
 });
 
@@ -18,7 +33,7 @@ const steps = [
   },
   {
     icon: <Sparkles className="h-5 w-5" strokeWidth={1.5} />,
-    text: "Poczekaj 30 sekund, aż wydobędzie się pachnący dym — i tańczcie w chmurach!",
+    text: "Poczekaj 30 sekund, aż wydobędzie się pachnący dym - i tańczcie w obłokach!",
   },
 ];
 
@@ -30,7 +45,7 @@ function ThankYouPage() {
           <Link to="/" className="flex items-center gap-2">
             <Sparkles className="h-5 w-5 text-primary" strokeWidth={1.5} />
             <span className="font-serif text-2xl font-semibold tracking-wide">
-              TaniecW<span className="italic text-primary">Chmurach</span>
+              TaniecW<span className="italic text-primary">Obłokach</span>
             </span>
           </Link>
         </div>
@@ -50,17 +65,17 @@ function ThankYouPage() {
 
           <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-muted-foreground">
             Wszystko poszło pomyślnie. Potwierdzenie zamówienia i szczegóły dostawy wysłaliśmy na
-            adres e-mail podany podczas płatności — sprawdź skrzynkę odbiorczą (a jakby co, folder
+            adres e-mail podany podczas płatności - sprawdź skrzynkę odbiorczą (a jakby co, folder
             spam).
           </p>
 
-          <div className="mx-auto mt-6 flex max-w-md flex-col items-center gap-3 sm:flex-row sm:justify-center">
-            <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-2 text-sm text-muted-foreground">
-              <Mail className="h-4 w-4 text-primary" strokeWidth={1.8} />
+          <div className="mx-auto mt-6 flex max-w-xl flex-col items-center gap-3 sm:flex-row sm:justify-center">
+            <div className="inline-flex items-center gap-4 rounded-full border border-border bg-card px-4 py-2 text-sm text-muted-foreground">
+              <Mail className="h-6 w-6 text-primary" strokeWidth={1.8} />
               Potwierdzenie znajdziesz w swojej skrzynce e-mail
             </div>
-            <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-2 text-sm text-muted-foreground">
-              <Heart className="h-4 w-4 text-primary" strokeWidth={1.8} />W paczce czeka karta z
+            <div className="inline-flex items-center gap-4 rounded-full border border-border bg-card px-4 py-2 text-sm text-muted-foreground">
+              <Heart className="h-6 w-6 text-primary" strokeWidth={1.8} />W paczce czeka karta z
               życzeniami
             </div>
           </div>

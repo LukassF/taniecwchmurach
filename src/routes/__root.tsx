@@ -69,33 +69,76 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
   );
 }
 
+const SITE_URL = "https://taniecwoblokach.pl";
+const SITE_NAME = "TaniecWObłokach";
+const DEFAULT_TITLE = "TaniecWObłokach – Pachnący Ciężki Dym na Pierwszy Taniec | Wesele";
+const DEFAULT_DESCRIPTION =
+  "Suchy lód odważony na Wasz moment, w komplecie z elegancką kartą z instrukcją i życzeniami. Magiczny pierwszy taniec w obłokach pachnącej mgły. Dostawa kurierem na terenie całej Polski.";
+
+const organizationJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: SITE_NAME,
+  alternateName: "LUCODE",
+  url: SITE_URL,
+  logo: `${SITE_URL}/favicon.png`,
+  image: `${SITE_URL}/favicon.png`,
+  description: DEFAULT_DESCRIPTION,
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "ul. Żywiecka 334",
+    postalCode: "43-300",
+    addressLocality: "Bielsko-Biała",
+    addressCountry: "PL",
+  },
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: "+48-798-767-199",
+    email: "lodywdomu.kontakt@gmail.com",
+    contactType: "customer service",
+    areaServed: "PL",
+    availableLanguage: "Polish",
+  },
+};
+
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: () => ({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "SmokeyVibe – Pachnący Ciężki Dym na Wesele" },
+      { title: DEFAULT_TITLE },
       {
         name: "description",
-        content:
-          "Suchy lód odważony na Wasz moment, w komplecie z elegancką kartą z instrukcją i życzeniami. Magiczny pierwszy taniec w chmurach pachnącej mgły.",
+        content: DEFAULT_DESCRIPTION,
       },
-      { name: "author", content: "SmokeyVibe" },
       {
-        property: "og:title",
-        content: "SmokeyVibe – Pachnący Ciężki Dym na Wesele",
+        name: "keywords",
+        content:
+          "suchy lód na wesele, ciężki dym wesele, pierwszy taniec w dymie, suchy lód spożywczy, dym weselny, efekt dymu na parkiecie, suchy lód cena",
       },
+      { name: "author", content: SITE_NAME },
+      { name: "robots", content: "index, follow" },
+      { name: "theme-color", content: "#2C2623" },
+      { property: "og:site_name", content: SITE_NAME },
+      { property: "og:title", content: DEFAULT_TITLE },
       {
         property: "og:description",
-        content:
-          "Magiczny pierwszy taniec w chmurach pachnącej mgły. Gotowe zestawy suchego lodu z zapachem wanilii i jaśminu.",
+        content: DEFAULT_DESCRIPTION,
       },
       { property: "og:type", content: "website" },
+      { property: "og:locale", content: "pl_PL" },
+      { property: "og:url", content: SITE_URL },
+      { property: "og:image", content: `${SITE_URL}/favicon.png` },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: DEFAULT_TITLE },
+      { name: "twitter:description", content: DEFAULT_DESCRIPTION },
+      { name: "twitter:image", content: `${SITE_URL}/favicon.png` },
+      { "script:ld+json": organizationJsonLd },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.png", type: "image/png" },
+      { rel: "apple-touch-icon", href: "/favicon.png" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       {
         rel: "preconnect",
@@ -116,7 +159,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="pl">
       <head>
         <HeadContent />
       </head>

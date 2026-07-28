@@ -36,7 +36,7 @@ export function Testimonials() {
           title={
             <>
               Miłość opowiedziana{" "}
-              <span className="font-serif italic text-primary">w chmurach dymu</span>
+              <span className="font-serif italic text-primary">w obłokach dymu</span>
             </>
           }
         />

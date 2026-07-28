@@ -17,13 +17,13 @@ export const PACKAGES = [
     features: [
       "5 kg suchego lodu spożywczego",
       "Olejek zapachowy (1 zapach)",
-      "Rękawice ochronne i dozownik",
+      "Rękawice ochronne i łyżka-miarka",
       "Elegancka karta z instrukcją i życzeniami",
       "Termobox izotermiczny",
       "10 minut efektownego dymu na parkiecie",
     ],
     highlight: false,
-    stripeId: "test_9B6cN60qDendbsKagr2Fa05",
+    stripeLink: "https://buy.stripe.com/bJe4gzesS3tl7NhdFndby02?locale=pl",
   },
   {
     name: "Zestaw Ślubny Premium",
@@ -41,14 +41,14 @@ export const PACKAGES = [
       "25 minut efektownego dymu na parkiecie",
     ],
     highlight: true,
-    stripeId: "test_aFa4gA1uH3IzeEW1JV2Fa04",
+    stripeLink: "https://buy.stripe.com/9B66oH84u4xpebF1WFdby01?locale=pl",
   },
   {
     name: "Zestaw Grand VIP",
     kg: "15 kg",
     price: "225",
     perKg: "~15 zł/kg",
-    desc: "Taniec, tort i sesja zdjęciowa w chmurach.",
+    desc: "Taniec, tort i sesja zdjęciowa w obłokach.",
     features: [
       "15 kg suchego lodu spożywczego",
       "3 zapachy premium",
@@ -58,7 +58,7 @@ export const PACKAGES = [
       "40 minut efektownego dymu na parkiecie",
     ],
     highlight: false,
-    stripeId: "test_4gM4gAddp6ULaoGgEP2Fa03",
+    stripeLink: "https://buy.stripe.com/8x26oH0C25BtffJbxfdby00?locale=pl",
   },
 ] as const;
 
@@ -130,7 +130,7 @@ export function Pricing() {
                 </ul>
 
                 <a
-                  href={STRIPE_PAYMENT_LINK + p.stripeId}
+                  href={p.stripeLink}
                   className={cn(
                     "mt-8 inline-flex items-center justify-center rounded-full px-6 py-3.5 text-sm font-medium transition-all",
                     p.highlight

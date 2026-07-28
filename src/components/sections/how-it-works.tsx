@@ -25,8 +25,8 @@ export function HowItWorks() {
     },
     {
       icon: <Sparkles className="h-6 w-6" strokeWidth={1.5} />,
-      title: "Taniec w Chmurach!",
-      desc: "Pachnący dym natychmiast zaściele parkiet. Wyciągnij siatkę, aby zakończyć pokaz.",
+      title: "Taniec w Obłokach!",
+      desc: "Pachnący dym natychmiast zaściele parkiet. Wyjmij łyżką resztki lodu z wiadra, aby zakończyć pokaz.",
     },
   ];
 
