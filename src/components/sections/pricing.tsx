@@ -23,7 +23,7 @@ export const PACKAGES = [
       "10 minut efektownego dymu na parkiecie",
     ],
     highlight: false,
-    stripeLink: "https://buy.stripe.com/bJe4gzesS3tl7NhdFndby02?locale=pl",
+    stripeLink: "https://buy.stripe.com/9B67sLdoO2ph8RldFndby03?locale=pl",
   },
   {
     name: "Zestaw Ślubny Premium",
@@ -41,7 +41,7 @@ export const PACKAGES = [
       "25 minut efektownego dymu na parkiecie",
     ],
     highlight: true,
-    stripeLink: "https://buy.stripe.com/9B66oH84u4xpebF1WFdby01?locale=pl",
+    stripeLink: "https://buy.stripe.com/4gMbJ10C2bZRd7B30Jdby04?locale=pl",
   },
   {
     name: "Zestaw Grand VIP",
@@ -51,14 +51,14 @@ export const PACKAGES = [
     desc: "Taniec, tort i sesja zdjęciowa w obłokach.",
     features: [
       "15 kg suchego lodu spożywczego",
-      "3 zapachy premium",
+      "Olejek zapachowy (2 zapachy do wyboru)",
       "Pełen komplet akcesoriów",
       "Elegancka karta z instrukcją i życzeniami",
       "Dedykowane wsparcie WhatsApp",
       "40 minut efektownego dymu na parkiecie",
     ],
     highlight: false,
-    stripeLink: "https://buy.stripe.com/8x26oH0C25BtffJbxfdby00?locale=pl",
+    stripeLink: "https://buy.stripe.com/7sYdR9acC9RJ1oTfNvdby05?locale=pl",
   },
 ] as const;
 
